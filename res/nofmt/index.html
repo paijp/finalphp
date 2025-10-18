@@ -1,0 +1,25 @@
+<FORM method=POST>
+<UL>
+<!--{if `0__mode__:g:seq`-->
+
+	<LI>login name <INPUT type=text name=login>
+	<LI><INPUT type=submit name=":login" value="send mail">
+	<LI>A mail with password setting URL will be sent.
+	<LI>After sent, login page will be shown. Please wait a mail.
+
+<!--}{elseif `1__mode__:g:seq`-->
+
+	<LI>new password <INPUT type=password name=pass>
+	<LI><INPUT type=submit name=":login" value="set password">
+	<LI>After set, login page will be shown. Please enter your ID and this new password.
+
+<!--}{else-->
+
+	<LI>login name <INPUT type=text name=login>
+	<LI>password <INPUT type=password name=pass>
+	<LI><INPUT type=submit name=":login" value="Login">
+	<LI><A href="?mode=0">Forget password?</A>
+
+<!--}-->
+</UL>
+</FORM>
